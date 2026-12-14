@@ -1,0 +1,27 @@
+onset	duration	trial_type	source_trial
+0.0	10.0	Lifting-Lowering	Trial 12 - Fatigue
+10.0	1.0	Transition	Trial 12 - Fatigue
+11.0	10.0	Lifting-Lowering	Trial 12 - Fatigue
+21.0	2.0	Transition	Trial 12 - Fatigue
+23.0	7.0	Lifting-Lowering	Trial 12 - Fatigue
+30.0	1.0	Transition	Trial 12 - Fatigue
+31.0	10.0	Lifting-Lowering	Trial 12 - Fatigue
+41.0	1.0	Transition	Trial 12 - Fatigue
+42.0	10.0	Lifting-Lowering	Trial 12 - Fatigue
+52.0	1.0	Transition	Trial 12 - Fatigue
+53.0	5.0	Lifting-Lowering	Trial 12 - Fatigue
+58.0	2.0	Transition	Trial 12 - Fatigue
+60.0	4.0	Push	Trial 12 - Fatigue
+64.0	4.0	Pull	Trial 12 - Fatigue
+68.0	2.0	Transition	Trial 12 - Fatigue
+70.0	10.0	Lifting-Lowering	Trial 12 - Fatigue
+80.0	1.0	Transition	Trial 12 - Fatigue
+81.0	7.0	Lifting-Lowering	Trial 12 - Fatigue
+88.0	1.0	Transition	Trial 12 - Fatigue
+89.0	7.0	Lifting-Lowering	Trial 12 - Fatigue
+96.0	1.0	Transition	Trial 12 - Fatigue
+97.0	8.0	Lifting-Lowering	Trial 12 - Fatigue
+105.0	1.0	Transition	Trial 12 - Fatigue
+106.0	7.0	Lifting-Lowering	Trial 12 - Fatigue
+113.0	1.0	Transition	Trial 12 - Fatigue
+114.0	5.0	Lifting-Lowering	Trial 12 - Fatigue

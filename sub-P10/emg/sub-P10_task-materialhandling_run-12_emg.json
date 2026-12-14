@@ -1,0 +1,21 @@
+{
+  "TaskName": "materialhandling",
+  "Manufacturer": "Mindrove",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 112.998,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "Eight-channel armband on the dominant right forearm; electrodes 7 and 8 over brachioradialis and extensor carpi radialis longus; remaining positions distributed around the forearm.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 8,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Occupational lifting/lowering and cart pushing/pulling tasks.",
+  "HardwareFilters": "n/a"
+}

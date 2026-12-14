@@ -1,0 +1,2 @@
+1.0.0 2026-12-14
+- Initial BIDS conversion of the eight raw forearm EMG channels from Zenodo record 24949663; source activity annotations retained as events.

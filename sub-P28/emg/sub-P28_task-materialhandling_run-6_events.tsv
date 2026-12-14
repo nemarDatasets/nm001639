@@ -1,0 +1,27 @@
+onset	duration	trial_type	source_trial
+0.0	6.0	Lifting-Lowering	Trial 6
+6.0	1.0	Transition	Trial 6
+7.0	8.0	Lifting-Lowering	Trial 6
+15.0	1.0	Transition	Trial 6
+16.0	6.0	Lifting-Lowering	Trial 6
+22.0	1.0	Transition	Trial 6
+23.0	6.0	Lifting-Lowering	Trial 6
+29.0	1.0	Transition	Trial 6
+30.0	7.0	Lifting-Lowering	Trial 6
+37.0	1.0	Transition	Trial 6
+38.0	5.0	Lifting-Lowering	Trial 6
+43.0	1.0	Transition	Trial 6
+44.0	6.0	Push	Trial 6
+50.0	6.0	Pull	Trial 6
+56.0	3.0	Transition	Trial 6
+59.0	8.0	Lifting-Lowering	Trial 6
+67.0	1.0	Transition	Trial 6
+68.0	7.0	Lifting-Lowering	Trial 6
+75.0	1.0	Transition	Trial 6
+76.0	4.0	Lifting-Lowering	Trial 6
+80.0	1.0	Transition	Trial 6
+81.0	7.0	Lifting-Lowering	Trial 6
+88.0	1.0	Transition	Trial 6
+89.0	6.0	Lifting-Lowering	Trial 6
+95.0	1.0	Transition	Trial 6
+96.0	5.0	Lifting-Lowering	Trial 6

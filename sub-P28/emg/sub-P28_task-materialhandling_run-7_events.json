@@ -1,0 +1,14 @@
+{
+  "trial_type": {
+    "Description": "Source video-annotated Activity, preserved verbatim.",
+    "Levels": {
+      "Lifting-Lowering": "Lifting or lowering the load",
+      "Transition": "Movement between labeled task phases",
+      "Push": "Pushing the cart",
+      "Pull": "Pulling the cart"
+    }
+  },
+  "source_trial": {
+    "Description": "Source Trial Number text; Fatigue is the upstream trial suffix."
+  }
+}

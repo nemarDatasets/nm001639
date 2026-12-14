@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "P-prefixed participant label from the source recording filename; one label per person."
+  }
+}

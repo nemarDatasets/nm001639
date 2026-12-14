@@ -1,0 +1,25 @@
+{
+  "Name": "A Kinematic and Electromyographic Dataset for Ergonomic Risk Assessment in Manual Material Handling",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Taori, Sakshi",
+    "Nussbaum, Maury",
+    "Lim, Sol"
+  ],
+  "Version": "1.0.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.24949663",
+      "DOI": "10.5281/zenodo.24949663",
+      "Version": "24949663"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-08812-w"
+  ],
+  "EthicsApprovals": [
+    "The study procedures were approved by the Institutional Review Board (IRB) of Virginia Tech (IRB-24\u2013376),"
+  ]
+}
