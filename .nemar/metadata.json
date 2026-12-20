@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "A Kinematic and Electromyographic Dataset for Ergonomic Risk Assessment in Manual Material Handling",
+  "description": "An EMG-only BIDS conversion of a dataset collected for ergonomic risk assessment during manual material handling. It contains 467 eight-channel raw forearm EMG recordings from 40 participants, sampled at 500 Hz with a Mindrove armband, covering lifting/lowering and cart pushing/pulling. Events derive from video-based activity annotations.",
+  "methods_description": "A Mindrove armband recorded eight channels of unfiltered raw EMG at 500 Hz on the dominant right forearm. Electrodes 7 and 8 were placed over brachioradialis and extensor carpi radialis longus. Raw EMG channels were converted from microvolts to BDF with no filtering, resampling, or rereferencing. Events were taken from source video-based activity annotations (Lifting-Lowering, Transition, Push, Pull).",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Taori, Sakshi": {
       "orcid": "0000-0001-5536-7705",
@@ -31,6 +36,30 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "Ergonomics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
+    },
+    {
+      "term": "manual material handling"
+    },
+    {
+      "term": "lifting"
+    },
+    {
+      "term": "forearm"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24949663",
@@ -53,14 +82,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "A Kinematic and Electromyographic Dataset for Ergonomic Risk Assessment in Manual Material Handling",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "602 MB (469 files)"
   ],
@@ -69,34 +95,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "An EMG-only BIDS conversion of raw forearm electromyography recorded with an eight-channel armband during manual material handling tasks, including lifting/lowering and cart pushing/pulling. It covers 40 participants and 467 trial recordings sampled at 500 Hz, totalling about 14.5 hours. The data support ergonomic risk assessment, and events retain the source activity annotations from video.",
-  "methods_description": "Eight-channel raw forearm EMG was recorded at 500 Hz with a Mindrove armband on the dominant right forearm. Electrodes 7 and 8 were over brachioradialis and extensor carpi radialis longus. Raw EMG_CH1-8 channels were converted to BDF without filtering, resampling, or rereferencing. Events come from source video-based activity annotations.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "EMG"
-    },
-    {
-      "term": "ergonomics"
-    },
-    {
-      "term": "manual material handling"
-    },
-    {
-      "term": "forearm"
-    },
-    {
-      "term": "lifting"
-    },
-    {
-      "term": "risk assessment"
-    }
-  ],
-  "source_hash": "13086ef45650c9d70861c6c80d29de4c84c287045c3dd8c7580cc9bc32b8a3c4"
+  "source_hash": "2f7ec5e2343d236d28a4502fbc75756cea9a3d666c627dbabb423bb7b1f971e1"
 }
