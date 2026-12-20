@@ -1,6 +1,8 @@
 # A Kinematic and Electromyographic Dataset for Ergonomic Risk Assessment in Manual Material Handling
 
-This is an EMG-only BIDS conversion of the raw forearm EMG signals in the source release. It contains 40 participants, 467 trial recordings and 14.540833333 hours measured from sample counts at the documented 500 Hz.
+This is an EMG-only BIDS conversion of the raw forearm EMG signals in the source release. It contains 40 participants, 467 BDF EMG recordings with 8 channels per recording, sampled at 500 Hz, totalling 14.540833333 hours measured from sample counts.
+
+Events: every recording has an `events.tsv` built from the source video-based activity annotations (Lifting-Lowering, Transition, Push, Pull). No hardware trigger or marker channel exists in this dataset (TriggerChannelCount 0), so no hardware event markers are included.
 
 ## Source and scope
 Pinned dataset: https://doi.org/10.5281/zenodo.24949663 (CC-BY-4.0).
@@ -16,6 +18,38 @@ Subject labels come from the P-prefixed source filenames and remain consistent a
 
 ## Ethics and citation
 The study paper reports approval by the Institutional Review Board of Virginia Tech (IRB-24–376). The exact approval clause is in EthicsApprovals. Cite the pinned dataset and its paper. Creators are listed in dataset_description.json in source order.
+
+## License
+Released under CC-BY-4.0, as declared in dataset_description.json. The LICENSE file in this dataset is the official CC-BY-4.0 text.
+
+## File layout
+```
+README                              this file
+LICENSE                             CC-BY-4.0 license text
+CHANGES                             version history
+dataset_description.json            BIDS dataset metadata
+participants.tsv                    one row per participant (40)
+participants.json                   description of participants.tsv columns
+.bidsignore                         excludes .nemar/ from BIDS validation
+.gitattributes                      git-annex large-file rules
+.gitignore                          ignores .nemar/
+.nemar/metadata.json                NEMAR platform metadata
+.github/workflows/                  bids-validation.yml, pr-merge.yml, version-check.yml
+sub-P1/ ... sub-P40/                one folder per participant (40 folders)
+    sub-<label>_scans.tsv           scan list for the participant
+    emg/                            EMG recordings for the participant
+        sub-<label>_task-materialhandling_run-<N>_emg.bdf         raw EMG (BDF, 8 channels, 500 Hz)
+        sub-<label>_task-materialhandling_run-<N>_emg.json        recording sidecar
+        sub-<label>_task-materialhandling_run-<N>_channels.tsv    channel list (EMG_CH1-EMG_CH8)
+        sub-<label>_task-materialhandling_run-<N>_events.tsv      activity annotations (onset, duration, trial_type, source_trial)
+        sub-<label>_task-materialhandling_run-<N>_events.json     event column and code descriptions
+derivatives/neuralreport/           NeuralReport QC output (not signal analysis)
+    README.md                       QC summary
+    dataset_description.json        derivative metadata
+    report.html                     QC report
+    summary.json                    QC metrics
+```
+The 467 recordings are spread across the 40 `sub-*/emg/` folders, one `_emg.bdf` per recording with its sidecars.
 
 ## Local quality checks
 All retained recordings were read back and compared with the source values within BDF quantization precision. Header durations, participant identities and source trial counts were reconciled. The four files in derivatives/neuralreport contain sanitized local QC output. NeuralReport ran in metadata/timeline mode because an optional stimulus extractor was unavailable; it is not a task-decoding or full signal-analysis result.

@@ -1,2 +1,6 @@
-1.0.0 2026-12-14
+1.0.1	2026-12-20
+- README: states 40 participants, 467 BDF EMG recordings, 8 channels per recording, 500 Hz and events status; adds a file layout and license section.
+- LICENSE replaced with the official CC-BY-4.0 text matching dataset_description.json License.
+- No data files changed.
+1.0.0	2026-12-14
 - Initial BIDS conversion of the eight raw forearm EMG channels from Zenodo record 24949663; source activity annotations retained as events.
