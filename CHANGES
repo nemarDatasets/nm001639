@@ -1,3 +1,8 @@
+1.0.2	2026-12-23
+	- README: Source and Ethics sections; ethics sentence quoted from the data descriptor.
+	- EthicsApprovals: removed a trailing comma from the quoted clause.
+	- No data files changed.
+
 1.0.1	2026-12-20
 - README: states 40 participants, 467 BDF EMG recordings, 8 channels per recording, 500 Hz and events status; adds a file layout and license section.
 - LICENSE replaced with the official CC-BY-4.0 text matching dataset_description.json License.
