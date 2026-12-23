@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Kinematic and Electromyographic Dataset for Ergonomic Risk Assessment in Manual Material Handling",
-  "description": "An EMG-only BIDS conversion of a dataset collected for ergonomic risk assessment during manual material handling. It contains 467 eight-channel raw forearm EMG recordings from 40 participants, sampled at 500 Hz with a Mindrove armband, covering lifting/lowering and cart pushing/pulling. Events derive from video-based activity annotations.",
-  "methods_description": "A Mindrove armband recorded eight channels of unfiltered raw EMG at 500 Hz on the dominant right forearm. Electrodes 7 and 8 were placed over brachioradialis and extensor carpi radialis longus. Raw EMG channels were converted from microvolts to BDF with no filtering, resampling, or rereferencing. Events were taken from source video-based activity annotations (Lifting-Lowering, Transition, Push, Pull).",
+  "description": "An EMG-only BIDS conversion of a kinematic and electromyographic dataset for ergonomic risk assessment in manual material handling. It contains 467 recordings from 40 participants, each with 8 channels of raw forearm EMG sampled at 500 Hz, totalling about 14.5 hours. Events derive from video-based annotations of lifting/lowering, transition, pushing and pulling activities.",
+  "methods_description": "Eight-channel raw EMG was recorded at 500 Hz from the dominant right forearm with a Mindrove armband. Electrodes 7 and 8 were over brachioradialis and extensor carpi radialis longus. Participants performed lifting/lowering and cart pushing/pulling tasks. Raw EMG channels were converted from microvolts to BDF without filtering, resampling or rereferencing. Events were taken from source video-based activity annotations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,18 +46,19 @@
       "term": "EMG"
     },
     {
-      "term": "Ergonomics",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006804"
+      "term": "manual material handling"
     },
     {
-      "term": "manual material handling"
+      "term": "ergonomic risk assessment"
+    },
+    {
+      "term": "forearm"
     },
     {
       "term": "lifting"
     },
     {
-      "term": "forearm"
+      "term": "push and pull"
     }
   ],
   "related_identifiers": [
@@ -98,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2f7ec5e2343d236d28a4502fbc75756cea9a3d666c627dbabb423bb7b1f971e1"
+  "source_hash": "de2e0aa9124019b114b3b6a47b24b8ae4927258bf8a240c715e4319f60456250"
 }
