@@ -8,7 +8,7 @@
     "Nussbaum, Maury",
     "Lim, Sol"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.5281/zenodo.24949663",
@@ -20,6 +20,6 @@
     "https://doi.org/10.1038/s41597-026-08812-w"
   ],
   "EthicsApprovals": [
-    "The study procedures were approved by the Institutional Review Board (IRB) of Virginia Tech (IRB-24–376)"
+    "The study procedures were approved by the Institutional Review Board (IRB) of Virginia Tech (IRB-24–376), and conducted in compliance with the ethical principles for research involving human subjects expressed in the Declaration of Helsinki."
   ]
 }

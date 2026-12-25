@@ -1,3 +1,7 @@
+1.0.4	2026-12-25
+	- Quoted the complete approval sentence and reconciled sample counts with the sum of sidecar durations.
+	- Renamed README to README.md, identified the converted Zenodo archive and clarified the reference metadata and scope of the quality report.
+
 1.0.3	2026-12-25
 	- channels.tsv: corrected the EMG units from V to uV, matching the BDF headers.
 	- channels.tsv: replaced the 0 and 250 Hz cutoffs with n/a. They were defaults of the BDF writer, not filters reported by the source.
