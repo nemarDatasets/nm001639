@@ -1,3 +1,8 @@
+1.0.3	2026-12-25
+	- channels.tsv: corrected the EMG units from V to uV, matching the BDF headers.
+	- channels.tsv: replaced the 0 and 250 Hz cutoffs with n/a. They were defaults of the BDF writer, not filters reported by the source.
+	- No recordings changed.
+
 1.0.2	2026-12-23
 	- README: Source and Ethics sections; ethics sentence quoted from the data descriptor.
 	- EthicsApprovals: removed a trailing comma from the quoted clause.
