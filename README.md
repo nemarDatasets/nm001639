@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001639-blue)](https://doi.org/10.82901/nemar.nm001639)
+
 # A Kinematic and Electromyographic Dataset for Ergonomic Risk Assessment in Manual Material Handling
 
 This is an EMG-only BIDS conversion of the raw forearm EMG signals in the source release. It contains 40 participants, 467 BDF EMG recordings with 8 channels per recording, sampled at 500 Hz, totalling 14.540833333 hours measured from sample counts. The recording sidecars sum to 14.540574 hours. The difference is one sampling interval (2 ms) per recording, or 0.934 seconds overall.
